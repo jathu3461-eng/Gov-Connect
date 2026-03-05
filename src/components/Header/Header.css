@@ -1,0 +1,60 @@
+.main-header {
+    background-color: var(--primary-navy);
+    color: white;
+    padding: 16px 20px 24px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-bottom: 16px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-name {
+    color: var(--accent-gold);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.bell-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--alert-red-text);
+    border-radius: 50%;
+    border: 2px solid var(--primary-navy);
+}
+
+.header-greeting h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.header-greeting p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
